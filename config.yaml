@@ -1,0 +1,14 @@
+samples:
+  - SRR23609079
+  - SRR23609080
+  - SRR23609081
+  - SRR23609082
+  - SRR23609083
+  - SRR23609084
+  - SRR23609085
+  - SRR23609086
+
+reference:
+  fasta: input/reference/NC_045512.2.fasta
+
+threads: 8

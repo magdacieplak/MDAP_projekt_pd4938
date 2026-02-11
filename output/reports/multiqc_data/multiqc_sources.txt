@@ -1,0 +1,17 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR23609079_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609079_1_fastqc.zip
+FastQC	all_sections	SRR23609079_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609079_2_fastqc.zip
+FastQC	all_sections	SRR23609080_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609080_1_fastqc.zip
+FastQC	all_sections	SRR23609080_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609080_2_fastqc.zip
+FastQC	all_sections	SRR23609081_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609081_1_fastqc.zip
+FastQC	all_sections	SRR23609081_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609081_2_fastqc.zip
+FastQC	all_sections	SRR23609082_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609082_1_fastqc.zip
+FastQC	all_sections	SRR23609082_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609082_2_fastqc.zip
+FastQC	all_sections	SRR23609083_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609083_1_fastqc.zip
+FastQC	all_sections	SRR23609083_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609083_2_fastqc.zip
+FastQC	all_sections	SRR23609084_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609084_1_fastqc.zip
+FastQC	all_sections	SRR23609084_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609084_2_fastqc.zip
+FastQC	all_sections	SRR23609085_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609085_1_fastqc.zip
+FastQC	all_sections	SRR23609085_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609085_2_fastqc.zip
+FastQC	all_sections	SRR23609086_1	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609086_1_fastqc.zip
+FastQC	all_sections	SRR23609086_2	/home/magdalane-cieplak/Pulpit/projek_MDAP/output/qc/SRR23609086_2_fastqc.zip
